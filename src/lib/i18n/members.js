@@ -1197,180 +1197,6 @@ export const membersJP = [
 		achievements: []
 	},
 	{
-		role: 'チームリーダー',
-		firstname: 'Gerelt-Od',
-		lastname: 'Surenjav',
-		image: '/images/members/profile_gereltod.jpeg',
-		bio: null,
-		current: [
-			{
-				title: 'チームリーダー',
-				organization: 'Mirai Technologies LLC',
-				date: '2024年より',
-				location: 'ウランバートル、モンゴル'
-			}
-		],
-		experiences: [
-			{
-				title: 'シニアソフトウェアエンジニア',
-				organization: 'GTN Mongolia',
-				date: '2022-2023年',
-				location: 'ウランバートル、モンゴル'
-			},
-			{
-				title: 'シニアソフトウェアエンジニア',
-				organization: 'TAB Solutions',
-				date: '2019-2020年',
-				location: 'ウランバートル、モンゴル'
-			},
-			{
-				title: 'ソフトウェアエンジニア',
-				organization: 'フリーランス',
-				date: '2017-2019年',
-				location: 'ウランバートル、モンゴル'
-			},
-			{
-				title: 'シニアソフトウェアエンジニア/最高技術責任者',
-				organization: 'TengerSystems LLC, ARD holdings',
-				date: '2014-2017年',
-				location: 'ウランバートル、モンゴル'
-			},
-			{
-				title: 'シニアソフトウェアエンジニア/最高技術責任者',
-				organization: 'SmartSolutions',
-				date: '2012-2014年',
-				location: 'ウランバートル、モンゴル'
-			},
-			{
-				title: 'ソフトウェアエンジニア',
-				organization: 'XacBank',
-				date: '2007-2012年',
-				location: 'ウランバートル、モンゴル'
-			},
-			{
-				title: 'ソフトウェア開発者',
-				organization: 'ECM',
-				date: '2005-2007年',
-				location: 'ウランバートル、モンゴル'
-			}
-		],
-		educations: [
-			{
-				title: 'ソフトウェアエンジニア',
-				organization: 'モンゴル科学技術大学 - コンピュータサイエンス・マネジメント学部',
-				date: '2000-2005年',
-				location: 'ウランバートル、モンゴル'
-			}
-		],
-		projects: [
-			'jobandwork.jp, System Designing, Cloud Infrastructure - GCP, 2019',
-			'Tele-conference(voting) system of THE CREATE HURAL(PARLIAMENT HOUSE) OF MONGOLIA was integrated in Finger identification system (Java, c#, DigitalPersona EIKON touch), 2018',
-			'Genius bank (for accounting and savings and credit cooperative) @ARD, 2014-2017',
-			'Traffic police fine system, A camera system to fine vehicles driving in bus lanes @SmartSolutions, 2012-2014',
-			'Surveillance camera system (Tattile, Merit Lillin), RF, IC-chip card programming @SmartSolutions, 2012-2014',
-			'AMAR mobile banking system, Telephone banking Core Development, C#/ASP.NET, XacBank, 2010',
-			'Internet banking system, Core Development, C#/ASP.NET, XacBank, 2008',
-			'Credit Scoring, EOffice, @ECM, 2005-2007'
-		],
-		achievements: [
-			'PRO: Microsoft .NET Framework 3.5を使用したASP.NETアプリケーションの設計・開発（ニューデリー、インド、2011年）',
-			'Microsoft.NET Framework 3.5、ASP.NETアプリケーション開発（ニューデリー、インド、2011年）',
-			'Microsoft.NET Framework 3.5、Windows Communication Foundationアプリケーション開発（ニューデリー、インド、2011年）'
-		]
-	},
-	{
-		role: 'チームリーダー',
-		firstname: 'Saruul-Ulzii',
-		lastname: 'Sampilnorov',
-		image: '/images/members/saruululzii.jpg',
-		bio: null,
-		current: [
-			{
-				title: 'チームリーダー',
-				organization: 'Mirai Technologies LLC',
-				date: '2025年より',
-				location: 'ウランバートル、モンゴル'
-			}
-		],
-		experiences: [
-			{
-				title: 'シニアフルスタック開発者',
-				organization: 'Mercedes-Benz Financial Services USA',
-				date: '2022年 - 2024年',
-				location: 'ミシガン州、米国'
-			},
-			{
-				title: 'フルスタック開発者',
-				organization: '2nd Community Systems LLC',
-				date: '2020年 - 2021年',
-				location: 'ウランバートル、モンゴル'
-			},
-			{
-				title: 'シニアフルスタック開発者',
-				organization: 'Nomch IT Consulting LLC',
-				date: '2017年 - 2019年',
-				location: 'ウランバートル、モンゴル'
-			},
-			{
-				title: 'フリーランス開発者・翻訳者',
-				organization: 'Upwork / Freelancer',
-				date: '2016年 - 2017年',
-				location: 'ウランバートル、モンゴル'
-			},
-			{
-				title: 'フルスタック開発者',
-				organization: 'MongolID LLC',
-				date: '2015年 - 2016年',
-				location: 'ウランバートル、モンゴル'
-			},
-			{
-				title: 'シニア開発者',
-				organization: 'ITZone LLC',
-				date: '2010年 - 2015年',
-				location: 'ウランバートル、モンゴル'
-			}
-		],
-		educations: [
-			{
-				title: '修士号 - コンピューターサイエンス',
-				organization: 'Maharishi International University',
-				date: '2021年 - 2023年',
-				location: 'アイオワ州、米国'
-			},
-			{
-				title: '修士号 - コンピューターサイエンス',
-				organization: 'モンゴル科学技術大学',
-				date: '2010年 - 2012年',
-				location: 'ウランバートル、モンゴル'
-			},
-			{
-				title: '学士号 - ソフトウェア工学',
-				organization: 'モンゴル科学技術大学',
-				date: '2006年 - 2010年',
-				location: 'ウランバートル、モンゴル'
-			}
-		],
-		projects: [
-			'ERPシステム - .NET, C#, Oracle',
-			'Bone Shakerモバイルゲーム - Unity',
-			'GPS追跡システム - Java, Ionic',
-			'教育用モバイルアプリ - Kotlin, Swift, MySQL',
-			'GlobalWorldモバイルアプリ - Flutter, Firebase'
-		],
-		achievements: [
-			'数学高校優勝学生 - モンゴル科学技術大学 (2006年)',
-			'第1位 - 学生記述幾何学オリンピアード、モンゴル科学技術大学 (2008年)',
-			'三菱商事国際奨学金受賞者、モンゴル科学技術大学 (2009年)',
-			'第2位 - 学生哲学オリンピアード、モンゴル科学技術大学 (2009年)',
-			'チームメンバー - 学生数学オリンピアード、モンゴル (2009年)',
-			'優秀卒業生賞、モンゴル科学技術大学 (2010年)',
-			'Microsoft認定技術スペシャリスト (2010年)',
-			'基礎情報技術者 (FE ITPEC)、在モンゴル日本大使館 (2010年)',
-			'第13位 - 学生プログラミングオリンピアード、モンゴル科学技術大学 (2010年)',
-			'第1位 - ゲームジャンル、モバイルICTコンペティション (2013年)'
-		]
-	},
-	{
 		role: 'フォワードデプロイドエンジニア',
 		firstname: 'Bat-Orshikh',
 		lastname: 'Baavgaikhuu',
@@ -1549,6 +1375,180 @@ export const membersJP = [
 			'マルチチェーンチケット'
 		],
 		achievements: []
+	},
+	{
+		role: 'チームリーダー',
+		firstname: 'Gerelt-Od',
+		lastname: 'Surenjav',
+		image: '/images/members/profile_gereltod.jpeg',
+		bio: null,
+		current: [
+			{
+				title: 'チームリーダー',
+				organization: 'Mirai Technologies LLC',
+				date: '2024年より',
+				location: 'ウランバートル、モンゴル'
+			}
+		],
+		experiences: [
+			{
+				title: 'シニアソフトウェアエンジニア',
+				organization: 'GTN Mongolia',
+				date: '2022-2023年',
+				location: 'ウランバートル、モンゴル'
+			},
+			{
+				title: 'シニアソフトウェアエンジニア',
+				organization: 'TAB Solutions',
+				date: '2019-2020年',
+				location: 'ウランバートル、モンゴル'
+			},
+			{
+				title: 'ソフトウェアエンジニア',
+				organization: 'フリーランス',
+				date: '2017-2019年',
+				location: 'ウランバートル、モンゴル'
+			},
+			{
+				title: 'シニアソフトウェアエンジニア/最高技術責任者',
+				organization: 'TengerSystems LLC, ARD holdings',
+				date: '2014-2017年',
+				location: 'ウランバートル、モンゴル'
+			},
+			{
+				title: 'シニアソフトウェアエンジニア/最高技術責任者',
+				organization: 'SmartSolutions',
+				date: '2012-2014年',
+				location: 'ウランバートル、モンゴル'
+			},
+			{
+				title: 'ソフトウェアエンジニア',
+				organization: 'XacBank',
+				date: '2007-2012年',
+				location: 'ウランバートル、モンゴル'
+			},
+			{
+				title: 'ソフトウェア開発者',
+				organization: 'ECM',
+				date: '2005-2007年',
+				location: 'ウランバートル、モンゴル'
+			}
+		],
+		educations: [
+			{
+				title: 'ソフトウェアエンジニア',
+				organization: 'モンゴル科学技術大学 - コンピュータサイエンス・マネジメント学部',
+				date: '2000-2005年',
+				location: 'ウランバートル、モンゴル'
+			}
+		],
+		projects: [
+			'jobandwork.jp, System Designing, Cloud Infrastructure - GCP, 2019',
+			'Tele-conference(voting) system of THE CREATE HURAL(PARLIAMENT HOUSE) OF MONGOLIA was integrated in Finger identification system (Java, c#, DigitalPersona EIKON touch), 2018',
+			'Genius bank (for accounting and savings and credit cooperative) @ARD, 2014-2017',
+			'Traffic police fine system, A camera system to fine vehicles driving in bus lanes @SmartSolutions, 2012-2014',
+			'Surveillance camera system (Tattile, Merit Lillin), RF, IC-chip card programming @SmartSolutions, 2012-2014',
+			'AMAR mobile banking system, Telephone banking Core Development, C#/ASP.NET, XacBank, 2010',
+			'Internet banking system, Core Development, C#/ASP.NET, XacBank, 2008',
+			'Credit Scoring, EOffice, @ECM, 2005-2007'
+		],
+		achievements: [
+			'PRO: Microsoft .NET Framework 3.5を使用したASP.NETアプリケーションの設計・開発（ニューデリー、インド、2011年）',
+			'Microsoft.NET Framework 3.5、ASP.NETアプリケーション開発（ニューデリー、インド、2011年）',
+			'Microsoft.NET Framework 3.5、Windows Communication Foundationアプリケーション開発（ニューデリー、インド、2011年）'
+		]
+	},
+	{
+		role: 'チームリーダー',
+		firstname: 'Saruul-Ulzii',
+		lastname: 'Sampilnorov',
+		image: '/images/members/saruululzii.jpg',
+		bio: null,
+		current: [
+			{
+				title: 'チームリーダー',
+				organization: 'Mirai Technologies LLC',
+				date: '2025年より',
+				location: 'ウランバートル、モンゴル'
+			}
+		],
+		experiences: [
+			{
+				title: 'シニアフルスタック開発者',
+				organization: 'Mercedes-Benz Financial Services USA',
+				date: '2022年 - 2024年',
+				location: 'ミシガン州、米国'
+			},
+			{
+				title: 'フルスタック開発者',
+				organization: '2nd Community Systems LLC',
+				date: '2020年 - 2021年',
+				location: 'ウランバートル、モンゴル'
+			},
+			{
+				title: 'シニアフルスタック開発者',
+				organization: 'Nomch IT Consulting LLC',
+				date: '2017年 - 2019年',
+				location: 'ウランバートル、モンゴル'
+			},
+			{
+				title: 'フリーランス開発者・翻訳者',
+				organization: 'Upwork / Freelancer',
+				date: '2016年 - 2017年',
+				location: 'ウランバートル、モンゴル'
+			},
+			{
+				title: 'フルスタック開発者',
+				organization: 'MongolID LLC',
+				date: '2015年 - 2016年',
+				location: 'ウランバートル、モンゴル'
+			},
+			{
+				title: 'シニア開発者',
+				organization: 'ITZone LLC',
+				date: '2010年 - 2015年',
+				location: 'ウランバートル、モンゴル'
+			}
+		],
+		educations: [
+			{
+				title: '修士号 - コンピューターサイエンス',
+				organization: 'Maharishi International University',
+				date: '2021年 - 2023年',
+				location: 'アイオワ州、米国'
+			},
+			{
+				title: '修士号 - コンピューターサイエンス',
+				organization: 'モンゴル科学技術大学',
+				date: '2010年 - 2012年',
+				location: 'ウランバートル、モンゴル'
+			},
+			{
+				title: '学士号 - ソフトウェア工学',
+				organization: 'モンゴル科学技術大学',
+				date: '2006年 - 2010年',
+				location: 'ウランバートル、モンゴル'
+			}
+		],
+		projects: [
+			'ERPシステム - .NET, C#, Oracle',
+			'Bone Shakerモバイルゲーム - Unity',
+			'GPS追跡システム - Java, Ionic',
+			'教育用モバイルアプリ - Kotlin, Swift, MySQL',
+			'GlobalWorldモバイルアプリ - Flutter, Firebase'
+		],
+		achievements: [
+			'数学高校優勝学生 - モンゴル科学技術大学 (2006年)',
+			'第1位 - 学生記述幾何学オリンピアード、モンゴル科学技術大学 (2008年)',
+			'三菱商事国際奨学金受賞者、モンゴル科学技術大学 (2009年)',
+			'第2位 - 学生哲学オリンピアード、モンゴル科学技術大学 (2009年)',
+			'チームメンバー - 学生数学オリンピアード、モンゴル (2009年)',
+			'優秀卒業生賞、モンゴル科学技術大学 (2010年)',
+			'Microsoft認定技術スペシャリスト (2010年)',
+			'基礎情報技術者 (FE ITPEC)、在モンゴル日本大使館 (2010年)',
+			'第13位 - 学生プログラミングオリンピアード、モンゴル科学技術大学 (2010年)',
+			'第1位 - ゲームジャンル、モバイルICTコンペティション (2013年)'
+		]
 	},
 	{
 		role: 'ソフトウェアエンジニア',
@@ -3645,181 +3645,6 @@ export const membersEN = [
 		achievements: []
 	},
 	{
-		role: 'Team Leader',
-		firstname: 'Gerelt-Od',
-		lastname: 'Surenjav',
-		image: '/images/members/profile_gereltod.jpeg',
-		bio: null,
-		current: [
-			{
-				title: 'Team Leader',
-				organization: 'Mirai Technologies LLC',
-				date: 'Since 2024',
-				location: 'Ulaanbaatar, Mongolia'
-			}
-		],
-		experiences: [
-			{
-				title: 'Senior Software Engineer',
-				organization: 'GTN Mongolia',
-				date: '2022-2023',
-				location: 'Ulaanbaatar, Mongolia'
-			},
-			{
-				title: 'Senior Software Engineer',
-				organization: 'TAB Solutions',
-				date: '2019-2020',
-				location: 'Ulaanbaatar, Mongolia'
-			},
-			{
-				title: 'Software Engineer',
-				organization: 'Freelancer',
-				date: '2017-2019',
-				location: 'Ulaanbaatar, Mongolia'
-			},
-			{
-				title: 'Senior Software Engineer/CTO',
-				organization: ' TengerSystems LLC, ARD holdings',
-				date: '2014-2017',
-				location: 'Ulaanbaatar, Mongolia'
-			},
-			{
-				title: 'Senior Software Engineer/CTO',
-				organization: 'SmartSolutions',
-				date: '2012-2014',
-				location: 'Ulaanbaatar, Mongolia'
-			},
-			{
-				title: 'Software Engineer',
-				organization: 'XacBank',
-				date: '2007-2012',
-				location: 'Ulaanbaatar, Mongolia'
-			},
-			{
-				title: 'Software Developer',
-				organization: 'ECM',
-				date: '2005-2007',
-				location: 'Ulaanbaatar, Mongolia'
-			}
-		],
-		educations: [
-			{
-				title: 'Software Engineer',
-				organization:
-					'Mongolian University of Science and Technology - Computer Science and Management School',
-				date: '2000-2005',
-				location: 'Ulaanbaatar, Mongolia'
-			}
-		],
-		projects: [
-			'jobandwork.jp, System Designing, Cloud Infrastructure - GCP, 2019',
-			'Tele-conference(voting) system of THE CREATE HURAL(PARLIAMENT HOUSE) OF MONGOLIA was integrated in Finger identification system (Java, c#, DigitalPersona EIKON touch), 2018',
-			'Genius bank (for accounting and savings and credit cooperative) @ARD, 2014-2017',
-			'Traffic police fine system, A camera system to fine vehicles driving in bus lanes @SmartSolutions, 2012-2014',
-			'Surveillance camera system (Tattile, Merit Lillin), RF, IC-chip card programming @SmartSolutions, 2012-2014',
-			'AMAR mobile banking system, Telephone banking Core Development, C#/ASP.NET, XacBank, 2010',
-			'Internet banking system, Core Development, C#/ASP.NET, XacBank, 2008',
-			'Credit Scoring, EOffice, @ECM, 2005-2007'
-		],
-		achievements: [
-			'PRO: Designing and Developing ASP.NET Applications using Microsoft .NET Framework 3.5 (New Delhi India, 2011)',
-			'Microsoft.NET Framework 3.5, ASP.NET Application Development (New Delhi India, 2011)',
-			'Microsoft.NET Framework 3.5, Windows Communication Foundation Application Development (New Delhi India, 2011)'
-		]
-	},
-	{
-		role: 'Team Leader',
-		firstname: 'Saruul-Ulzii',
-		lastname: 'Sampilnorov',
-		image: '/images/members/saruululzii.jpg',
-		bio: null,
-		current: [
-			{
-				title: 'Team Leader',
-				organization: 'Mirai Technologies LLC',
-				date: 'Since 2025',
-				location: 'Ulaanbaatar, Mongolia'
-			}
-		],
-		experiences: [
-			{
-				title: 'Senior Full-Stack Developer',
-				organization: 'Mercedes-Benz Financial Services USA',
-				date: '2022 - 2024',
-				location: 'Michigan, USA'
-			},
-			{
-				title: 'Full-Stack Developer',
-				organization: '2nd Community Systems LLC',
-				date: '2020 - 2021',
-				location: 'Ulaanbaatar, Mongolia'
-			},
-			{
-				title: 'Senior Full-Stack Developer',
-				organization: 'Nomch IT Consulting LLC',
-				date: '2017 - 2019',
-				location: 'Ulaanbaatar, Mongolia'
-			},
-			{
-				title: 'Freelance Developer & Translator',
-				organization: 'Upwork / Freelancer',
-				date: '2016 - 2017',
-				location: 'Ulaanbaatar, Mongolia'
-			},
-			{
-				title: 'Full-Stack Developer',
-				organization: 'MongolID LLC',
-				date: '2015 - 2016',
-				location: 'Ulaanbaatar, Mongolia'
-			},
-			{
-				title: 'Senior Developer',
-				organization: 'ITZone LLC',
-				date: '2010 - 2015',
-				location: 'Ulaanbaatar, Mongolia'
-			}
-		],
-		educations: [
-			{
-				title: 'Master’s Degree - Computer Science',
-				organization: 'Maharishi International University',
-				date: '2021 - 2023',
-				location: 'Iowa, USA'
-			},
-			{
-				title: 'Master’s Degree - Computer Science',
-				organization: 'Mongolian University of Science and Technology',
-				date: '2010 - 2012',
-				location: 'Ulaanbaatar, Mongolia'
-			},
-			{
-				title: 'Bachelor’s Degree - Software Engineering',
-				organization: 'Mongolian University of Science and Technology',
-				date: '2006 - 2010',
-				location: 'Ulaanbaatar, Mongolia'
-			}
-		],
-		projects: [
-			'ERP System - .NET, C#, Oracle',
-			'Bone Shaker Mobile Game - Unity',
-			'GPS Tracking System - Java, Ionic',
-			'Educational Mobile App - Kotlin, Swift, MySQL',
-			'GlobalWorld Mobile App - Flutter, Firebase'
-		],
-		achievements: [
-			'Champion Student - Mathematics High School, Mongolian University of Science and Technology (2006)',
-			'1st Place - Student Descriptive Geometry Olympiad, Mongolian University of Science and Technology (2008)',
-			'Mitsubishi Corporation International Scholarship Awardee, Mongolian University of Science and Technology (2009)',
-			'2nd Place - Student Philosophy Olympiad, Mongolian University of Science and Technology (2009)',
-			'Team Member - Student Math Olympiad, Mongolia (2009)',
-			'Outstanding Graduate Student Award, Mongolian University of Science and Technology (2010)',
-			'Microsoft Certified Technology Specialist (2010)',
-			'Fundamental Information Technology Engineer (FE ITPEC), Embassy of Japan in Mongolia (2010)',
-			'13th Place - Student Programming Olympiad, Mongolian University of Science and Technology (2010)',
-			'1st Place - Game Genre, Mobile ICT Competition (2013)'
-		]
-	},
-	{
 		role: 'Forward Deployed Engineer',
 		firstname: 'Bat-Orshikh',
 		lastname: 'Baavgaikhuu',
@@ -3998,6 +3823,181 @@ export const membersEN = [
 			'Multichain ticketing'
 		],
 		achievements: []
+	},
+	{
+		role: 'Team Leader',
+		firstname: 'Gerelt-Od',
+		lastname: 'Surenjav',
+		image: '/images/members/profile_gereltod.jpeg',
+		bio: null,
+		current: [
+			{
+				title: 'Team Leader',
+				organization: 'Mirai Technologies LLC',
+				date: 'Since 2024',
+				location: 'Ulaanbaatar, Mongolia'
+			}
+		],
+		experiences: [
+			{
+				title: 'Senior Software Engineer',
+				organization: 'GTN Mongolia',
+				date: '2022-2023',
+				location: 'Ulaanbaatar, Mongolia'
+			},
+			{
+				title: 'Senior Software Engineer',
+				organization: 'TAB Solutions',
+				date: '2019-2020',
+				location: 'Ulaanbaatar, Mongolia'
+			},
+			{
+				title: 'Software Engineer',
+				organization: 'Freelancer',
+				date: '2017-2019',
+				location: 'Ulaanbaatar, Mongolia'
+			},
+			{
+				title: 'Senior Software Engineer/CTO',
+				organization: ' TengerSystems LLC, ARD holdings',
+				date: '2014-2017',
+				location: 'Ulaanbaatar, Mongolia'
+			},
+			{
+				title: 'Senior Software Engineer/CTO',
+				organization: 'SmartSolutions',
+				date: '2012-2014',
+				location: 'Ulaanbaatar, Mongolia'
+			},
+			{
+				title: 'Software Engineer',
+				organization: 'XacBank',
+				date: '2007-2012',
+				location: 'Ulaanbaatar, Mongolia'
+			},
+			{
+				title: 'Software Developer',
+				organization: 'ECM',
+				date: '2005-2007',
+				location: 'Ulaanbaatar, Mongolia'
+			}
+		],
+		educations: [
+			{
+				title: 'Software Engineer',
+				organization:
+					'Mongolian University of Science and Technology - Computer Science and Management School',
+				date: '2000-2005',
+				location: 'Ulaanbaatar, Mongolia'
+			}
+		],
+		projects: [
+			'jobandwork.jp, System Designing, Cloud Infrastructure - GCP, 2019',
+			'Tele-conference(voting) system of THE CREATE HURAL(PARLIAMENT HOUSE) OF MONGOLIA was integrated in Finger identification system (Java, c#, DigitalPersona EIKON touch), 2018',
+			'Genius bank (for accounting and savings and credit cooperative) @ARD, 2014-2017',
+			'Traffic police fine system, A camera system to fine vehicles driving in bus lanes @SmartSolutions, 2012-2014',
+			'Surveillance camera system (Tattile, Merit Lillin), RF, IC-chip card programming @SmartSolutions, 2012-2014',
+			'AMAR mobile banking system, Telephone banking Core Development, C#/ASP.NET, XacBank, 2010',
+			'Internet banking system, Core Development, C#/ASP.NET, XacBank, 2008',
+			'Credit Scoring, EOffice, @ECM, 2005-2007'
+		],
+		achievements: [
+			'PRO: Designing and Developing ASP.NET Applications using Microsoft .NET Framework 3.5 (New Delhi India, 2011)',
+			'Microsoft.NET Framework 3.5, ASP.NET Application Development (New Delhi India, 2011)',
+			'Microsoft.NET Framework 3.5, Windows Communication Foundation Application Development (New Delhi India, 2011)'
+		]
+	},
+	{
+		role: 'Team Leader',
+		firstname: 'Saruul-Ulzii',
+		lastname: 'Sampilnorov',
+		image: '/images/members/saruululzii.jpg',
+		bio: null,
+		current: [
+			{
+				title: 'Team Leader',
+				organization: 'Mirai Technologies LLC',
+				date: 'Since 2025',
+				location: 'Ulaanbaatar, Mongolia'
+			}
+		],
+		experiences: [
+			{
+				title: 'Senior Full-Stack Developer',
+				organization: 'Mercedes-Benz Financial Services USA',
+				date: '2022 - 2024',
+				location: 'Michigan, USA'
+			},
+			{
+				title: 'Full-Stack Developer',
+				organization: '2nd Community Systems LLC',
+				date: '2020 - 2021',
+				location: 'Ulaanbaatar, Mongolia'
+			},
+			{
+				title: 'Senior Full-Stack Developer',
+				organization: 'Nomch IT Consulting LLC',
+				date: '2017 - 2019',
+				location: 'Ulaanbaatar, Mongolia'
+			},
+			{
+				title: 'Freelance Developer & Translator',
+				organization: 'Upwork / Freelancer',
+				date: '2016 - 2017',
+				location: 'Ulaanbaatar, Mongolia'
+			},
+			{
+				title: 'Full-Stack Developer',
+				organization: 'MongolID LLC',
+				date: '2015 - 2016',
+				location: 'Ulaanbaatar, Mongolia'
+			},
+			{
+				title: 'Senior Developer',
+				organization: 'ITZone LLC',
+				date: '2010 - 2015',
+				location: 'Ulaanbaatar, Mongolia'
+			}
+		],
+		educations: [
+			{
+				title: 'Master’s Degree - Computer Science',
+				organization: 'Maharishi International University',
+				date: '2021 - 2023',
+				location: 'Iowa, USA'
+			},
+			{
+				title: 'Master’s Degree - Computer Science',
+				organization: 'Mongolian University of Science and Technology',
+				date: '2010 - 2012',
+				location: 'Ulaanbaatar, Mongolia'
+			},
+			{
+				title: 'Bachelor’s Degree - Software Engineering',
+				organization: 'Mongolian University of Science and Technology',
+				date: '2006 - 2010',
+				location: 'Ulaanbaatar, Mongolia'
+			}
+		],
+		projects: [
+			'ERP System - .NET, C#, Oracle',
+			'Bone Shaker Mobile Game - Unity',
+			'GPS Tracking System - Java, Ionic',
+			'Educational Mobile App - Kotlin, Swift, MySQL',
+			'GlobalWorld Mobile App - Flutter, Firebase'
+		],
+		achievements: [
+			'Champion Student - Mathematics High School, Mongolian University of Science and Technology (2006)',
+			'1st Place - Student Descriptive Geometry Olympiad, Mongolian University of Science and Technology (2008)',
+			'Mitsubishi Corporation International Scholarship Awardee, Mongolian University of Science and Technology (2009)',
+			'2nd Place - Student Philosophy Olympiad, Mongolian University of Science and Technology (2009)',
+			'Team Member - Student Math Olympiad, Mongolia (2009)',
+			'Outstanding Graduate Student Award, Mongolian University of Science and Technology (2010)',
+			'Microsoft Certified Technology Specialist (2010)',
+			'Fundamental Information Technology Engineer (FE ITPEC), Embassy of Japan in Mongolia (2010)',
+			'13th Place - Student Programming Olympiad, Mongolian University of Science and Technology (2010)',
+			'1st Place - Game Genre, Mobile ICT Competition (2013)'
+		]
 	},
 	{
 		role: 'Software Engineer',
