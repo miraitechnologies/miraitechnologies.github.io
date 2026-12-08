@@ -2574,6 +2574,32 @@ export const membersJP = [
 			'2019年 - 第2位, 第17回全国思考力オリンピアード, 第2ラウンド',
 			'2015年 - チェッカー1級資格, 全国ジュニア選手権'
 		]
+	},
+	{
+		role: '情報セキュリティ担当者',
+		firstname: 'Munkhbagana',
+		lastname: 'Munkhtur',
+		image: '/images/members/munkhbagana.jpg',
+		bio: '',
+		current: [
+			{
+				title: '情報セキュリティ担当者',
+				organization: 'Mirai Technologies LLC',
+				date: '2026年より',
+				location: 'ウランバートル、モンゴル'
+			}
+		],
+		experiences: [],
+		educations: [
+			{
+				title: 'サイバーセキュリティ学士',
+				organization: 'モンゴル科学技術大学',
+				date: '2022-2026年',
+				location: 'ウランバートル、モンゴル'
+			}
+		],
+		projects: [],
+		achievements: ['2026年 第3位（団体部門）、モンゴル全国プログラミングオリンピック']
 	}
 ];
 
@@ -5170,5 +5196,31 @@ export const membersEN = [
 			'2019 - 2nd Place, 17th National Thinking Skills Olympiad, Second Round',
 			'2015 - First-Degree Qualification in Checkers, National Junior Championship'
 		]
+	},
+	{
+		role: 'Information Security Officer',
+		firstname: 'Munkhbagana',
+		lastname: 'Munkhtur',
+		image: '/images/members/munkhbagana.jpg',
+		bio: '',
+		current: [
+			{
+				title: 'Information Security Officer',
+				organization: 'Mirai Technologies LLC',
+				date: 'Since 2026',
+				location: 'Ulaanbaatar, Mongolia'
+			}
+		],
+		experiences: [],
+		educations: [
+			{
+				title: 'Bachelor in Cyber Security',
+				organization: 'Mongolian University of Science and Technology',
+				date: '2022 - 2026',
+				location: 'Ulaanbaatar, Mongolia'
+			}
+		],
+		projects: [],
+		achievements: ['2026 3rd Place (Team), National Programming Olympiad, Mongolia']
 	}
 ];
