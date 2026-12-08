@@ -838,6 +838,101 @@ export const membersJP = [
 		achievements: []
 	},
 	{
+		role: 'コンサルタント',
+		firstname: 'Erdenebileg',
+		lastname: 'Batbaatar',
+		image: '/images/members/erdenebileg.jpg',
+		bio: '人工知能（AI）および機械学習分野で8年以上の経験を有するAI研究者。モンゴル国立大学でソフトウェア工学の学士号を取得後、韓国の忠北大学校でコンピュータサイエンスの修士号および博士号を取得。モンゴル、韓国、米国、フィンランドの大学、研究機関、テクノロジー企業において、豊富な実務・研究経験を積む。現在はフィンランドのトゥルク大学で博士研究員として、脳の情報処理機構に着想を得たコンピューティング、人工知能、ロボティクスを中心とした研究に従事している。',
+		current: [
+			{
+				title: '博士研究員',
+				organization: 'トゥルク大学',
+				date: '2026年より',
+				location: 'トゥルク、フィンランド'
+			},
+			{
+				title: 'コンサルタント',
+				organization: 'Mirai Technologies LLC',
+				date: '2026年より',
+				location: 'ウランバートル、モンゴル'
+			}
+		],
+		experiences: [
+			{
+				title: 'AIリサーチエンジニア',
+				organization: 'Neouly',
+				date: '2024-2026年',
+				location: 'ソウル、韓国'
+			},
+			{
+				title: '博士研究員',
+				organization: '韓国国立がんセンター（NCC）',
+				date: '2023-2024年',
+				location: '高陽、韓国'
+			},
+			{
+				title: '博士研究員',
+				organization: '韓国電子通信研究院（ETRI）',
+				date: '2021-2023年',
+				location: '大田、韓国'
+			},
+			{
+				title: '機械学習エンジニア',
+				organization: 'Ellexi',
+				date: '2020-2021年',
+				location: 'ソウル、韓国'
+			},
+			{
+				title: '博士研究員',
+				organization: '忠北大学校',
+				date: '2019-2020年',
+				location: '清州、韓国'
+			},
+			{
+				title: 'ソフトウェアエンジニア',
+				organization: 'United Telecommunications（Unitel）',
+				date: '2013-2015年',
+				location: 'ウランバートル、モンゴル'
+			}
+		],
+		educations: [
+			{
+				title: 'コンピュータサイエンス修士・博士',
+				organization: '忠北大学校',
+				date: '2015-2019年',
+				location: '清州、韓国'
+			},
+			{
+				title: 'ソフトウェア工学学士',
+				organization: 'モンゴル国立大学',
+				date: '2009-2013年',
+				location: 'ウランバートル、モンゴル'
+			}
+		],
+		projects: [
+			'メモリスタデバイスを用いたニューロモルフィックコンピューティング',
+			'探索学習の協調制御',
+			'生成モデルの比較分析',
+			'プライバシー保護型分散機械学習フレームワーク',
+			'GANを用いた合成医療データの生成',
+			'Transformerを用いた希少疾患画像の合成',
+			'ドローンのバッテリー消費量予測',
+			'物流異常検知システム',
+			'空気清浄機の消費電力最適化',
+			'教師なし学習による動画内の行動クラスタリング',
+			'マルチオミクスデータを用いたがん分類',
+			'未診断糖尿病の検出',
+			'郵便需要予測',
+			'意味・感情ニューラルネットワーク',
+			'オントロジーに基づく医療分野の固有表現認識（NER）',
+			'エネルギー予測（DeepEnergy）',
+			'リアルタイム適応型深層学習フレームワーク',
+			'高性能GPUコンピューティング',
+			'企業資源計画（ERP）プラットフォーム'
+		],
+		achievements: []
+	},
+	{
 		role: 'マネージャー、プロジェクトマネージャー',
 		firstname: 'Ganbold',
 		lastname: 'Sukhbat',
@@ -3450,6 +3545,103 @@ export const membersEN = [
 		],
 		projects: [],
 		achievements: []
+	},
+	{
+		role: 'Consultant',
+		firstname: 'Erdenebileg',
+		lastname: 'Batbaatar',
+		image: '/images/members/erdenebileg.jpg',
+		bio: "An artificial intelligence researcher with over eight years of experience in AI and machine learning. He earned his bachelor's degree in Software Engineering from the National University of Mongolia and his master's and doctoral degrees in Computer Science from Chungbuk National University, South Korea. He has gained professional and research experience across academia, research institutions, and the technology industry in Mongolia, South Korea, the United States, and Finland. He is currently a postdoctoral researcher at the University of Turku, Finland, focusing on brain-inspired computing, artificial intelligence, and robotics.",
+		current: [
+			{
+				title: 'Postdoctoral Researcher',
+				organization: 'University of Turku',
+				date: 'Since 2026',
+				location: 'Turku, Finland'
+			},
+			{
+				title: 'Consultant',
+				organization: 'Mirai Technologies LLC',
+				date: 'Since 2026',
+				location: 'Ulaanbaatar, Mongolia'
+			}
+		],
+		experiences: [
+			{
+				title: 'AI Research Engineer',
+				organization: 'Neouly',
+				date: '2024 - 2026',
+				location: 'Seoul, South Korea'
+			},
+			{
+				title: 'Postdoctoral Researcher',
+				organization: 'National Cancer Center (NCC) Korea',
+				date: '2023 - 2024',
+				location: 'Goyang, South Korea'
+			},
+			{
+				title: 'Postdoctoral Researcher',
+				organization: 'Electronics and Telecommunications Research Institute (ETRI)',
+				date: '2021 - 2023',
+				location: 'Daejeon, South Korea'
+			},
+			{
+				title: 'Machine Learning Engineer',
+				organization: 'Ellexi',
+				date: '2020 - 2021',
+				location: 'Seoul, South Korea'
+			},
+			{
+				title: 'Postdoctoral Researcher',
+				organization: 'Chungbuk National University',
+				date: '2019 - 2020',
+				location: 'Cheongju, South Korea'
+			},
+			{
+				title: 'Software Engineer',
+				organization: 'United Telecommunications (Unitel)',
+				date: '2013 - 2015',
+				location: 'Ulaanbaatar, Mongolia'
+			}
+		],
+		educations: [
+			{
+				title: 'M.S. & Ph.D. in Computer Science',
+				organization: 'Chungbuk National University',
+				date: '2015 - 2019',
+				location: 'Cheongju, South Korea'
+			},
+			{
+				title: 'B.S. in Software Engineering',
+				organization: 'National University of Mongolia',
+				date: '2009 - 2013',
+				location: 'Ulaanbaatar, Mongolia'
+			}
+		],
+		projects: [
+			'Neuromorphic Computing on Memristive Devices',
+			'Traversal Learning Coordination',
+			'Comparative Analysis of Generative Models',
+			'Privacy-Preserving Distributed ML Framework',
+			'GAN-based Synthetic Health Data Generation',
+			'Transformer-based Rare Disease Image Synthesis',
+			'Drone Battery Consumption Prediction',
+			'Logistics Anomaly Detection System',
+			'Air Purifier Power Optimization',
+			'Unsupervised Video Action Clustering',
+			'Cancer Classification via Multi-omics Data',
+			'Undiagnosed Diabetes Detection',
+			'Postal Demand Forecasting',
+			'Semantic-Emotion Neural Network',
+			'Ontology-based Healthcare NER',
+			'Energy Forecasting (DeepEnergy)',
+			'Real-Time Adaptive Deep Learning Framework',
+			'High-Performance GPU Computing',
+			'Enterprise Resource Planning (ERP) Platform'
+		],
+		achievements: [
+			'Awarded the Brain Korea 21 (BK21) Scholarship to complete a research internship at Indiana University–Purdue University Indianapolis (IUPUI) from Dec 2015 to Feb 2016.'
+		]
 	},
 	{
 		role: 'Manager, Project Manager',
