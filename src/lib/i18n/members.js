@@ -974,6 +974,99 @@ export const membersJP = [
 		]
 	},
 	{
+		role: '研究開発リード',
+		firstname: 'Yesui',
+		lastname: 'Baatar',
+		image: '/images/members/yesui.jpeg',
+		bio: null,
+		current: [
+			{
+				title: '研究開発リード',
+				organization: 'Mirai Technologies LLC',
+				date: '2024年より',
+				location: 'ウランバートル、モンゴル'
+			}
+		],
+		experiences: [
+			{
+				title: '会議ズームオペレーター',
+				organization: 'The International Academic Forum IAFOR',
+				date: '2021-2022年',
+				location: null
+			},
+			{
+				title: '会議組織委員会',
+				organization: 'AIESEC ボランティア組織',
+				date: '2018-2019年',
+				location: null
+			}
+		],
+		educations: [
+			{
+				title: '量子工学修士',
+				organization: '名古屋大学',
+				date: '2023年10月 - 継続中',
+				location: '名古屋、日本'
+			},
+			{
+				title: '応用物理学学士',
+				organization: '名古屋大学',
+				date: '2019年10月-2023年9月',
+				location: '名古屋、日本'
+			}
+		],
+		projects: [
+			'学士論文: 通常金属/絶縁体/通常金属/絶縁体/超伝導体接合におけるコンダクタンス',
+			'カスタマイズされた人間検出モデル'
+		],
+		achievements: [
+			'2011年 書道オリンピアード - モンゴル大統領名誉ディプロマ（成功参加）',
+			'2017年 国家物理オリンピアード名誉証明書'
+		]
+	},
+	{
+		role: 'システムセキュリティチームリーダー',
+		firstname: 'Nurjan',
+		lastname: 'Janaikhan',
+		image: '/images/members/nurjan.jpg',
+		bio: null,
+		current: [
+			{
+				title: '情報セキュリティスペシャリスト',
+				organization: 'Mirai Technologies LLC',
+				date: '2025年より',
+				location: 'ウランバートル、モンゴル'
+			}
+		],
+		experiences: [
+			{
+				title: 'システム管理者',
+				organization: 'Golomt銀行',
+				date: '2017 - 2019年',
+				location: 'ウランバートル、モンゴル'
+			},
+			{
+				title: 'システムエンジニア',
+				organization: 'IT Zone LLC',
+				date: '2020 - 2022年',
+				location: 'ウランバートル、モンゴル'
+			}
+		],
+		educations: [
+			{
+				title: '準学士 - コンピューターサイエンス',
+				organization: 'モンゴル国立大学',
+				date: '2005 - 2009年',
+				location: 'ウランバートル、モンゴル'
+			}
+		],
+		projects: [
+			'SIGO - システムアップグレードプロジェクトにおけるインフラ環境更新',
+			'モンゴル銀行 - システムアップグレードプロジェクトにおけるインフラ環境更新'
+		],
+		achievements: []
+	},
+	{
 		role: 'ブリッジエンジニア',
 		firstname: 'Batzorigt',
 		lastname: 'Rentsen',
@@ -1069,99 +1162,6 @@ export const membersJP = [
 				location: 'ウランバートル、モンゴル'
 			}
 		]
-	},
-	{
-		role: '研究開発リード',
-		firstname: 'Yesui',
-		lastname: 'Baatar',
-		image: '/images/members/yesui.jpeg',
-		bio: null,
-		current: [
-			{
-				title: '研究開発リード',
-				organization: 'Mirai Technologies LLC',
-				date: '2024年より',
-				location: 'ウランバートル、モンゴル'
-			}
-		],
-		experiences: [
-			{
-				title: '会議ズームオペレーター',
-				organization: 'The International Academic Forum IAFOR',
-				date: '2021-2022年',
-				location: null
-			},
-			{
-				title: '会議組織委員会',
-				organization: 'AIESEC ボランティア組織',
-				date: '2018-2019年',
-				location: null
-			}
-		],
-		educations: [
-			{
-				title: '量子工学修士',
-				organization: '名古屋大学',
-				date: '2023年10月 - 継続中',
-				location: '名古屋、日本'
-			},
-			{
-				title: '応用物理学学士',
-				organization: '名古屋大学',
-				date: '2019年10月-2023年9月',
-				location: '名古屋、日本'
-			}
-		],
-		projects: [
-			'学士論文: 通常金属/絶縁体/通常金属/絶縁体/超伝導体接合におけるコンダクタンス',
-			'カスタマイズされた人間検出モデル'
-		],
-		achievements: [
-			'2011年 書道オリンピアード - モンゴル大統領名誉ディプロマ（成功参加）',
-			'2017年 国家物理オリンピアード名誉証明書'
-		]
-	},
-	{
-		role: 'システムセキュリティチームリーダー',
-		firstname: 'Nurjan',
-		lastname: 'Janaikhan',
-		image: '/images/members/nurjan.jpg',
-		bio: null,
-		current: [
-			{
-				title: '情報セキュリティスペシャリスト',
-				organization: 'Mirai Technologies LLC',
-				date: '2025年より',
-				location: 'ウランバートル、モンゴル'
-			}
-		],
-		experiences: [
-			{
-				title: 'システム管理者',
-				organization: 'Golomt銀行',
-				date: '2017 - 2019年',
-				location: 'ウランバートル、モンゴル'
-			},
-			{
-				title: 'システムエンジニア',
-				organization: 'IT Zone LLC',
-				date: '2020 - 2022年',
-				location: 'ウランバートル、モンゴル'
-			}
-		],
-		educations: [
-			{
-				title: '準学士 - コンピューターサイエンス',
-				organization: 'モンゴル国立大学',
-				date: '2005 - 2009年',
-				location: 'ウランバートル、モンゴル'
-			}
-		],
-		projects: [
-			'SIGO - システムアップグレードプロジェクトにおけるインフラ環境更新',
-			'モンゴル銀行 - システムアップグレードプロジェクトにおけるインフラ環境更新'
-		],
-		achievements: []
 	},
 	{
 		role: 'チームリーダー',
@@ -3420,6 +3420,100 @@ export const membersEN = [
 			'1994 Bronze medal, National Mathematics Olympiad, Mongolia'
 		]
 	},
+
+	{
+		role: 'R&D Lead',
+		firstname: 'Yesui',
+		lastname: 'Baatar',
+		image: '/images/members/yesui.jpeg',
+		bio: null,
+		current: [
+			{
+				title: 'R&D Lead',
+				organization: 'Mirai Technologies LLC',
+				date: 'Since 2024',
+				location: 'Ulaanbaatar, Mongolia'
+			}
+		],
+		experiences: [
+			{
+				title: 'Conference Zoom Operator',
+				organization: 'The International Academic Forum IAFOR',
+				date: '2021 - 2022',
+				location: null
+			},
+			{
+				title: 'Conference Organizing Committee',
+				organization: 'AIESEC volunteering organization',
+				date: '2018 - 2019',
+				location: null
+			}
+		],
+		educations: [
+			{
+				title: 'Master in Quantum Engineering',
+				organization: 'Nagoya University',
+				date: '2023/10 - ongoing',
+				location: 'Nagayo, Japan'
+			},
+			{
+				title: 'Bachelor in Applied Physics',
+				organization: 'Nagoya University',
+				date: '2019/10-2023/09',
+				location: 'Nagayo, Japan'
+			}
+		],
+		projects: [
+			'Bachelor Thesis: Conductance through Normal Metal/Insulator/Normal Metal/Insulator/Superconductor junction',
+			'Customized human detection model'
+		],
+		achievements: [
+			'2011 Calligraphy Olympiad - Honorary Diploma of the President of Mongolia for successful participation',
+			'2017 State Physics Olympiad Honorary Certificate'
+		]
+	},
+	{
+		role: 'Information Security Lead',
+		firstname: 'Nurjan',
+		lastname: 'Janaikhan',
+		image: '/images/members/nurjan.jpg',
+		bio: null,
+		current: [
+			{
+				title: 'Information Security Specialist',
+				organization: 'Mirai Technologies LLC',
+				date: 'Since 2025',
+				location: 'Ulaanbaatar, Mongolia'
+			}
+		],
+		experiences: [
+			{
+				title: 'System Admin',
+				organization: 'Golomt Bank',
+				date: '2017 - 2019',
+				location: 'Ulaanbaatar, Mongolia'
+			},
+			{
+				title: 'System Engineer',
+				organization: 'IT Zone LLC',
+				date: '2020 - 2022',
+				location: 'Ulaanbaatar, Mongolia'
+			}
+		],
+		educations: [
+			{
+				title: 'Associate Degree - Computer Science',
+				organization: 'National University of Mongolia',
+				date: '2005 - 2009',
+				location: 'Ulaanbaatar, Mongolia'
+			}
+		],
+		projects: [
+			'SIGO - Infrastructure Environment Renewal within the System Upgrade Project',
+			'Bank of Mongolia - Infrastructure Environment Renewal within the System Upgrade Project'
+		],
+		achievements: []
+	},
 	{
 		role: 'Bridge Engineer',
 		firstname: 'Batzorigt',
@@ -3516,99 +3610,6 @@ export const membersEN = [
 				location: 'Ulaanbaatar, Mongolia'
 			}
 		]
-	},
-	{
-		role: 'R&D Lead',
-		firstname: 'Yesui',
-		lastname: 'Baatar',
-		image: '/images/members/yesui.jpeg',
-		bio: null,
-		current: [
-			{
-				title: 'R&D Lead',
-				organization: 'Mirai Technologies LLC',
-				date: 'Since 2024',
-				location: 'Ulaanbaatar, Mongolia'
-			}
-		],
-		experiences: [
-			{
-				title: 'Conference Zoom Operator',
-				organization: 'The International Academic Forum IAFOR',
-				date: '2021 - 2022',
-				location: null
-			},
-			{
-				title: 'Conference Organizing Committee',
-				organization: 'AIESEC volunteering organization',
-				date: '2018 - 2019',
-				location: null
-			}
-		],
-		educations: [
-			{
-				title: 'Master in Quantum Engineering',
-				organization: 'Nagoya University',
-				date: '2023/10 - ongoing',
-				location: 'Nagayo, Japan'
-			},
-			{
-				title: 'Bachelor in Applied Physics',
-				organization: 'Nagoya University',
-				date: '2019/10-2023/09',
-				location: 'Nagayo, Japan'
-			}
-		],
-		projects: [
-			'Bachelor Thesis: Conductance through Normal Metal/Insulator/Normal Metal/Insulator/Superconductor junction',
-			'Customized human detection model'
-		],
-		achievements: [
-			'2011 Calligraphy Olympiad - Honorary Diploma of the President of Mongolia for successful participation',
-			'2017 State Physics Olympiad Honorary Certificate'
-		]
-	},
-	{
-		role: 'Information Security Lead',
-		firstname: 'Nurjan',
-		lastname: 'Janaikhan',
-		image: '/images/members/nurjan.jpg',
-		bio: null,
-		current: [
-			{
-				title: 'Information Security Specialist',
-				organization: 'Mirai Technologies LLC',
-				date: 'Since 2025',
-				location: 'Ulaanbaatar, Mongolia'
-			}
-		],
-		experiences: [
-			{
-				title: 'System Admin',
-				organization: 'Golomt Bank',
-				date: '2017 - 2019',
-				location: 'Ulaanbaatar, Mongolia'
-			},
-			{
-				title: 'System Engineer',
-				organization: 'IT Zone LLC',
-				date: '2020 - 2022',
-				location: 'Ulaanbaatar, Mongolia'
-			}
-		],
-		educations: [
-			{
-				title: 'Associate Degree - Computer Science',
-				organization: 'National University of Mongolia',
-				date: '2005 - 2009',
-				location: 'Ulaanbaatar, Mongolia'
-			}
-		],
-		projects: [
-			'SIGO - Infrastructure Environment Renewal within the System Upgrade Project',
-			'Bank of Mongolia - Infrastructure Environment Renewal within the System Upgrade Project'
-		],
-		achievements: []
 	},
 	{
 		role: 'Team Leader',
