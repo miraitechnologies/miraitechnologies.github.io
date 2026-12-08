@@ -195,6 +195,143 @@ export const membersJP = [
 	},
 	{
 		role: 'コンサルタント',
+		firstname: 'Takato',
+		lastname: 'Horii',
+		image: '/images/members/takato.jpg',
+		bio: '認知発達ロボティクス、記号創発ロボティクス、感情発達の計算論的モデリング、ロボット学習、ヒューマンロボットインタラクションを専門とする准教授。',
+		current: [
+			{
+				title: 'コンサルタント',
+				organization: 'Mirai Technologies LLC',
+				date: '2023年より',
+				location: 'ウランバートル、モンゴル'
+			},
+			{
+				title: '准教授',
+				organization: '大阪大学大学院 基礎工学研究科',
+				date: '2024年より',
+				location: '大阪、日本'
+			},
+			{
+				title: '連携研究者',
+				organization: '東京大学 ニューロインテリジェンス国際研究機構',
+				date: '2025年より',
+				location: '東京、日本'
+			},
+			{
+				title: '兼任教員',
+				organization: '大阪大学 先導的学際研究機構',
+				date: '2020年より',
+				location: '大阪、日本'
+			}
+		],
+		experiences: [
+			{
+				title: '協力研究員',
+				organization: '東京大学 ニューロインテリジェンス国際研究機構',
+				date: '2022-2025年',
+				location: '東京、日本'
+			},
+			{
+				title: '講師',
+				organization: '大阪大学大学院 基礎工学研究科',
+				date: '2020-2024年',
+				location: '大阪、日本'
+			},
+			{
+				title: '客員研究員',
+				organization: '東京大学 ニューロインテリジェンス国際研究機構',
+				date: '2019-2022年',
+				location: '東京、日本'
+			},
+			{
+				title: '助教',
+				organization: '大阪大学大学院 基礎工学研究科',
+				date: '2019-2020年',
+				location: '大阪、日本'
+			},
+			{
+				title: '特任助教',
+				organization: '電気通信大学大学院 情報理工学研究科',
+				date: '2018-2019年',
+				location: '東京、日本'
+			},
+			{
+				title: '協力研究員',
+				organization: '国立研究開発法人 情報通信研究機構',
+				date: '2018-2019年',
+				location: '日本'
+			},
+			{
+				title: '特任研究員',
+				organization: '電気通信大学大学院 情報理工学研究科',
+				date: '2017-2018年',
+				location: '東京、日本'
+			},
+			{
+				title: '特別研究員（DC2）',
+				organization: '日本学術振興会',
+				date: '2015-2017年',
+				location: '日本'
+			},
+			{
+				title: '非常勤講師',
+				organization: '大阪府立大学工業高等専門学校',
+				date: '2014-2016年',
+				location: '大阪、日本'
+			}
+		],
+		educations: [
+			{
+				title: '博士（工学）取得',
+				organization: '大阪大学',
+				date: '2018年',
+				location: '大阪、日本'
+			},
+			{
+				title: '博士後期課程（単位取得退学）',
+				organization: '大阪大学大学院 工学研究科 知能・機能創成工学専攻',
+				date: '2013-2017年',
+				location: '大阪、日本'
+			},
+			{
+				title: '修士（工学）',
+				organization: '大阪大学大学院 工学研究科 知能・機能創成工学専攻',
+				date: '2011-2013年',
+				location: '大阪、日本'
+			},
+			{
+				title: '学士（工学）',
+				organization: '豊田工業高等専門学校 専攻科 電子機械工学専攻',
+				date: '2009-2011年',
+				location: '愛知、日本'
+			}
+		],
+		projects: [
+			'次世代造船所に向けたAI協働ロボットの開発',
+			'AI生産工程シミュレーション基盤に関する研究開発',
+			'Self Mirroring Twinsを活用した人とAIの共生および主体的社会創成（JST CREST）',
+			'大規模言語モデル、線形計画法、依存グラフを用いたマルチロボットタスクプランニング',
+			'強化学習と世界モデルを用いたロボットマニピュレーションおよびスキル獲得',
+			'予測符号化理論に基づく乳児の学習過程の計算論的モデリング',
+			'能動的推論に基づく感情発達とヒューマンロボットインタラクションのモデル化',
+			'ロボットシステム向け柔軟触覚センサの開発と応用'
+		],
+		achievements: [
+			'2017年 International Conference on Human-Agent Interaction 最優秀学生論文賞',
+			'2017年 日本ロボット学会賞（ロボカップジャパンオープン）',
+			'2015年 MAGDAコンファレンス 優秀ポスター講演論文賞',
+			'2014年 International Conference on Human-Agent Interaction 優秀ポスター賞',
+			'2013年 人工知能学会 研究会優秀賞',
+			'2013年 ロボカップ日本委員会 ロボカップ研究賞',
+			'2013年 日本ロボット学会賞',
+			'2012年 人工知能学会賞',
+			'2010年 日本学生支援機構 優秀学生顕彰 学術部門 優秀賞',
+			'2008年 文部科学大臣奨励賞'
+		]
+	},
+	{
+		role: 'コンサルタント',
 		firstname: 'Otgonbayar',
 		lastname: 'Uuye',
 		image: '/images/members/otgonbayar.jpeg',
@@ -2635,6 +2772,147 @@ export const membersEN = [
 		],
 		projects: [],
 		achievements: []
+	},
+	{
+		role: 'Consultant',
+		firstname: 'Takato',
+		lastname: 'Horii',
+		image: '/images/members/takato.jpg',
+		bio: 'Associate Professor specializing in cognitive developmental robotics, symbol emergence robotics, computational modeling of emotional development, robot learning, and human-robot interaction.',
+		current: [
+			{
+				title: 'Consultant',
+				organization: 'Mirai Technologies LLC',
+				date: 'Since 2026',
+				location: 'Ulaanbaatar, Mongolia'
+			},
+			{
+				title: 'Associate Professor',
+				organization: 'The University of Osaka, Graduate School of Engineering Science',
+				date: 'Since 2024',
+				location: 'Osaka, Japan'
+			},
+			{
+				title: 'Affiliated Faculty',
+				organization:
+					'The University of Tokyo, International Research Center for Neurointelligence',
+				date: 'Since 2025',
+				location: 'Tokyo, Japan'
+			},
+			{
+				title: 'Concurrent Faculty Member',
+				organization:
+					'The University of Osaka, Institute for Open and Transdisciplinary Research Initiatives',
+				date: 'Since 2020',
+				location: 'Osaka, Japan'
+			}
+		],
+		experiences: [
+			{
+				title: 'Associate Research Fellow',
+				organization:
+					'The University of Tokyo, International Research Center for Neurointelligence',
+				date: '2022 - 2025',
+				location: 'Tokyo, Japan'
+			},
+			{
+				title: 'Lecturer',
+				organization: 'Osaka University, Graduate School of Engineering Science',
+				date: '2020 - 2024',
+				location: 'Osaka, Japan'
+			},
+			{
+				title: 'Visiting Researcher',
+				organization:
+					'The University of Tokyo, International Research Center for Neurointelligence',
+				date: '2019 - 2022',
+				location: 'Tokyo, Japan'
+			},
+			{
+				title: 'Assistant Professor',
+				organization: 'Osaka University, Graduate School of Engineering Science',
+				date: '2019 - 2020',
+				location: 'Osaka, Japan'
+			},
+			{
+				title: 'Project Assistant Professor',
+				organization: 'The University of Electro-Communications',
+				date: '2018 - 2019',
+				location: 'Tokyo, Japan'
+			},
+			{
+				title: 'Research Fellow',
+				organization: 'National Institute of Information and Communications Technology',
+				date: '2018 - 2019',
+				location: 'Japan'
+			},
+			{
+				title: 'Project Researcher',
+				organization: 'The University of Electro-Communications',
+				date: '2017 - 2018',
+				location: 'Tokyo, Japan'
+			},
+			{
+				title: 'JSPS Research Fellow (DC2)',
+				organization: 'Japan Society for the Promotion of Science',
+				date: '2015 - 2017',
+				location: 'Japan'
+			},
+			{
+				title: 'Part-time Lecturer',
+				organization: 'Osaka Prefecture University College of Technology',
+				date: '2014 - 2016',
+				location: 'Osaka, Japan'
+			}
+		],
+		educations: [
+			{
+				title: 'Ph.D. in Engineering',
+				organization: 'Osaka University',
+				date: '2018',
+				location: 'Osaka, Japan'
+			},
+			{
+				title: 'Doctoral Program in Engineering',
+				organization: 'Osaka University, Graduate School of Engineering',
+				date: '2013 - 2017',
+				location: 'Osaka, Japan'
+			},
+			{
+				title: 'Master of Engineering',
+				organization: 'Osaka University',
+				date: '2011 - 2013',
+				location: 'Osaka, Japan'
+			},
+			{
+				title: 'Bachelor of Engineering',
+				organization: 'Toyota National College of Technology',
+				date: '2009 - 2011',
+				location: 'Aichi, Japan'
+			}
+		],
+		projects: [
+			'Development of AI-powered collaborative robots for next-generation shipyards',
+			'AI-based production process simulation research and development',
+			'Human-AI symbiosis and social co-creation through Self Mirroring Twins (JST CREST)',
+			'Multi-robot task planning using large language models, linear programming, and dependency graphs',
+			'Robot manipulation and skill acquisition using reinforcement learning and world models',
+			'Computational modeling of infant learning based on predictive coding theory',
+			'Modeling human emotional development and human-robot interaction through active inference',
+			'Development and application of soft tactile sensors for robotic systems'
+		],
+		achievements: [
+			'2017 Best Student Paper Award - International Conference on Human-Agent Interaction',
+			'2017 Robotics Society of Japan Award - RoboCup Japan Open',
+			'2015 Best Poster Presentation Award - MAGDA Conference',
+			'2014 Honorable Mention Poster Award - International Conference on Human-Agent Interaction',
+			'2013 SIG Research Award - Japanese Society for Artificial Intelligence',
+			'2013 Research Award - RoboCup Japan Open',
+			'2013 Robotics Society of Japan Award - RoboCup Japan Open',
+			'2012 Artificial Intelligence Award - RoboCup Japan Open',
+			'2010 Excellent Student Award, Academic Division - Japan Student Services Organization',
+			'2008 Incentive Award - Minister of Education, Culture, Sports, Science and Technology'
+		]
 	},
 	{
 		role: 'Consultant',
