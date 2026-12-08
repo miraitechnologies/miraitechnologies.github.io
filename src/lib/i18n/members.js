@@ -1371,14 +1371,14 @@ export const membersJP = [
 		]
 	},
 	{
-		role: 'ソフトウェアエンジニア',
+		role: 'フォワードデプロイドエンジニア',
 		firstname: 'Bat-Orshikh',
 		lastname: 'Baavgaikhuu',
 		image: '/images/members/bat-orshikh.jpeg',
 		bio: null,
 		current: [
 			{
-				title: 'ソフトウェアエンジニア',
+				title: 'フォワードデプロイドエンジニア',
 				organization: 'Mirai Technologies LLC',
 				date: '2022年より',
 				location: 'ウランバートル、モンゴル'
@@ -1432,14 +1432,14 @@ export const membersJP = [
 		]
 	},
 	{
-		role: 'ソフトウェアエンジニア',
+		role: 'フォワードデプロイドエンジニア',
 		firstname: 'Ganbayar',
 		lastname: 'Batkhishig',
 		image: '/images/members/ganbayar.jpeg',
 		bio: null,
 		current: [
 			{
-				title: 'ソフトウェアエンジニア',
+				title: 'フォワードデプロイドエンジニア',
 				organization: 'Mirai Technologies LLC',
 				date: '2022年より',
 				location: 'ウランバートル、モンゴル'
@@ -1487,14 +1487,14 @@ export const membersJP = [
 		]
 	},
 	{
-		role: 'ソフトウェアエンジニア',
+		role: 'フォワードデプロイドエンジニア',
 		firstname: 'Sukh-Erdene',
 		lastname: 'Nyamsukh',
 		image: '/images/members/nsukherdene.jpeg',
 		bio: `4年間の経験を持つ多才な開発者。厳しい環境で最先端技術を使用した高速・安全なシステムの構築に特化。常にスキル向上と毎日の学習に専念。強力な問題解決能力とチームプレイヤー。`,
 		current: [
 			{
-				title: 'ソフトウェアエンジニア',
+				title: 'フォワードデプロイドエンジニア',
 				organization: 'Mirai Technologies LLC',
 				date: '2023年より',
 				location: 'ウランバートル、モンゴル'
@@ -3820,14 +3820,14 @@ export const membersEN = [
 		]
 	},
 	{
-		role: 'Software Engineer',
+		role: 'Forward Deployed Engineer',
 		firstname: 'Bat-Orshikh',
 		lastname: 'Baavgaikhuu',
 		image: '/images/members/bat-orshikh.jpeg',
 		bio: null,
 		current: [
 			{
-				title: 'Software Engineer',
+				title: 'Forward Deployed Engineer',
 				organization: 'Mirai Technologies LLC',
 				date: 'Since 2022',
 				location: 'Ulaanbaatar, Mongolia'
@@ -3881,14 +3881,14 @@ export const membersEN = [
 		]
 	},
 	{
-		role: 'Software Engineer',
+		role: 'Forward Deployed Engineer',
 		firstname: 'Ganbayar',
 		lastname: 'Batkhishig',
 		image: '/images/members/ganbayar.jpeg',
 		bio: null,
 		current: [
 			{
-				title: 'Software Engineer',
+				title: 'Forward Deployed Engineer',
 				organization: 'Mirai Technologies LLC',
 				date: 'Since 2022',
 				location: 'Ulaanbaatar, Mongolia'
@@ -3936,14 +3936,14 @@ export const membersEN = [
 		]
 	},
 	{
-		role: 'Software Engineer',
+		role: 'Forward Deployed Engineer',
 		firstname: 'Sukh-Erdene',
 		lastname: 'Nyamsukh',
 		image: '/images/members/nsukherdene.jpeg',
 		bio: `Versatile developer offering 4 years of experience in demanding environments focused on producing fast-performant, secure systems using cutting-edge technologies. Dedicated to always improving one's skills and learning something new everyday. Strong problem solver and team player.`,
 		current: [
 			{
-				title: 'Software Engineer',
+				title: 'Forward Deployed Engineer',
 				organization: 'Mirai Technologies LLC',
 				date: 'Since 2023',
 				location: 'Ulaanbaatar, Mongolia'
