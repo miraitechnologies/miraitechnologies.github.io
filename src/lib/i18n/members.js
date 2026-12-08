@@ -1164,6 +1164,39 @@ export const membersJP = [
 		]
 	},
 	{
+		role: 'ブリッジエンジニア',
+		firstname: 'Byambadorj',
+		lastname: 'Baasan',
+		image: '/images/members/byambadorj.jpeg',
+		bio: null,
+		current: [
+			{
+				title: 'ブリッジエンジニア',
+				organization: 'Mirai Technologies LLC',
+				date: '2024年より',
+				location: 'ウランバートル、モンゴル'
+			}
+		],
+		experiences: [
+			{
+				title: 'フルスタック開発者',
+				organization: 'Dentsu Data Artist Mongol',
+				date: '2019-2024年',
+				location: 'ウランバートル、モンゴル'
+			}
+		],
+		educations: [
+			{
+				title: 'コンピュータサイエンス準学士',
+				organization: '熊本工業高等専門学校',
+				date: '2016-2019年',
+				location: '熊本、日本'
+			}
+		],
+		projects: ['ACM - AIを使用した広告バナー生成'],
+		achievements: []
+	},
+	{
 		role: 'チームリーダー',
 		firstname: 'Gerelt-Od',
 		lastname: 'Surenjav',
@@ -1779,39 +1812,6 @@ export const membersJP = [
 			'2016年 ミズーリ州立大学数学コンテスト、第1位（チーム）',
 			'2020年 USF工学部、コンピュータサイエンス優秀賞'
 		]
-	},
-	{
-		role: 'ソフトウェアエンジニア',
-		firstname: 'Byambadorj',
-		lastname: 'Baasan',
-		image: '/images/members/byambadorj.jpeg',
-		bio: null,
-		current: [
-			{
-				title: 'ソフトウェアエンジニア',
-				organization: 'Mirai Technologies LLC',
-				date: '2024年より',
-				location: 'ウランバートル、モンゴル'
-			}
-		],
-		experiences: [
-			{
-				title: 'フルスタック開発者',
-				organization: 'Dentsu Data Artist Mongol',
-				date: '2019-2024年',
-				location: 'ウランバートル、モンゴル'
-			}
-		],
-		educations: [
-			{
-				title: 'コンピュータサイエンス準学士',
-				organization: '熊本工業高等専門学校',
-				date: '2016-2019年',
-				location: '熊本、日本'
-			}
-		],
-		projects: ['ACM - AIを使用した広告バナー生成'],
-		achievements: []
 	},
 	{
 		role: 'ソフトウェアエンジニア',
@@ -3612,6 +3612,39 @@ export const membersEN = [
 		]
 	},
 	{
+		role: 'Bridge Engineer',
+		firstname: 'Byambadorj',
+		lastname: 'Baasan',
+		image: '/images/members/byambadorj.jpeg',
+		bio: null,
+		current: [
+			{
+				title: 'Bridge Engineer',
+				organization: 'Mirai Technologies LLC',
+				date: 'Since 2024',
+				location: 'Ulaanbaatar, Mongolia'
+			}
+		],
+		experiences: [
+			{
+				title: 'Full-stack developer',
+				organization: 'Dentsu Data Artist Mongol',
+				date: '2019 - 2024',
+				location: 'Ulaanbaatar, Mongolia'
+			}
+		],
+		educations: [
+			{
+				title: 'Associate Degree - Computer Science',
+				organization: 'Kumamoto National Institute of Technology',
+				date: '2016 - 2019',
+				location: 'Kumamoto, Japan'
+			}
+		],
+		projects: ['ACM - Advertisement banner generation using AI'],
+		achievements: []
+	},
+	{
 		role: 'Team Leader',
 		firstname: 'Gerelt-Od',
 		lastname: 'Surenjav',
@@ -4228,39 +4261,6 @@ export const membersEN = [
 			'2016 Missouri State College Math Competition, 1st place (Team)',
 			'2020 USF College of Engineering, Excellence in Computer Science Award'
 		]
-	},
-	{
-		role: 'Software Engineer',
-		firstname: 'Byambadorj',
-		lastname: 'Baasan',
-		image: '/images/members/byambadorj.jpeg',
-		bio: null,
-		current: [
-			{
-				title: 'Software Engineer',
-				organization: 'Mirai Technologies LLC',
-				date: 'Since 2024',
-				location: 'Ulaanbaatar, Mongolia'
-			}
-		],
-		experiences: [
-			{
-				title: 'Full-stack developer',
-				organization: 'Dentsu Data Artist Mongol',
-				date: '2019 - 2024',
-				location: 'Ulaanbaatar, Mongolia'
-			}
-		],
-		educations: [
-			{
-				title: 'Associate Degree - Computer Science',
-				organization: 'Kumamoto National Institute of Technology',
-				date: '2016 - 2019',
-				location: 'Kumamoto, Japan'
-			}
-		],
-		projects: ['ACM - Advertisement banner generation using AI'],
-		achievements: []
 	},
 	{
 		role: 'Software Engineer',
