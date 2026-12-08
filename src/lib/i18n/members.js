@@ -701,14 +701,14 @@ export const membersJP = [
 		achievements: []
 	},
 	{
-		role: 'マネージャー、ブリッジエンジニア',
+		role: 'マネージャー、プロジェクトマネージャー',
 		firstname: 'Ganbold',
 		lastname: 'Sukhbat',
 		image: '/images/members/ganbold.jpeg',
 		bio: null,
 		current: [
 			{
-				title: 'マネージャー、ブリッジエンジニア',
+				title: 'マネージャー、プロジェクトマネージャー',
 				organization: 'Mirai Technologies LLC',
 				date: '2022年より',
 				location: 'ウランバートル、モンゴル'
@@ -782,14 +782,14 @@ export const membersJP = [
 		achievements: ['1992年、1993年銅メダル、全国数学オリンピアード、モンゴル']
 	},
 	{
-		role: 'マネージャー、ブリッジエンジニア',
+		role: 'マネージャー、プロジェクトマネージャー',
 		firstname: 'Ganbayar',
 		lastname: 'Amgalan',
 		image: '/images/members/ganbayar_a.jpeg',
 		bio: null,
 		current: [
 			{
-				title: 'マネージャー、ブリッジエンジニア',
+				title: 'マネージャー、プロジェクトマネージャー',
 				organization: 'Mirai Technologies LLC',
 				date: '2024年より',
 				location: 'ウランバートル、モンゴル'
@@ -871,14 +871,14 @@ export const membersJP = [
 		]
 	},
 	{
-		role: 'マネージャー、ブリッジエンジニア',
+		role: 'マネージャー、プロジェクトマネージャー',
 		firstname: 'Enkhbayar',
 		lastname: 'Sanduijav',
 		image: '/images/members/enkhbayar.jpg',
 		bio: null,
 		current: [
 			{
-				title: 'マネージャー、ブリッジエンジニア',
+				title: 'マネージャー、プロジェクトマネージャー',
 				organization: 'Mirai Technologies LLC',
 				date: '2026年より',
 				location: 'ウランバートル、モンゴル'
@@ -3148,14 +3148,14 @@ export const membersEN = [
 		achievements: []
 	},
 	{
-		role: 'Manager, Bridge Engineer',
+		role: 'Manager, Project Manager',
 		firstname: 'Ganbold',
 		lastname: 'Sukhbat',
 		image: '/images/members/ganbold.jpeg',
 		bio: null,
 		current: [
 			{
-				title: 'Manager, Bridge Engineer',
+				title: 'Manager, Project Manager',
 				organization: 'Mirai Technologies LLC',
 				date: 'Since 2022',
 				location: 'Ulaanbaatar, Mongolia'
@@ -3229,14 +3229,14 @@ export const membersEN = [
 		achievements: ['1992, 1993 Bronze medals, National Mathematics Olympiad, Mongolia']
 	},
 	{
-		role: 'Manager, Bridge Engineer',
+		role: 'Manager, Project Manager',
 		firstname: 'Ganbayar',
 		lastname: 'Amgalan',
 		image: '/images/members/ganbayar_a.jpeg',
 		bio: null,
 		current: [
 			{
-				title: 'Manager, Bridge Engineer',
+				title: 'Manager, Project Manager',
 				organization: 'Mirai Technologies LLC',
 				date: 'Since 2024',
 				location: 'Ulaanbaatar, Mongolia'
@@ -3318,14 +3318,14 @@ export const membersEN = [
 		]
 	},
 	{
-		role: 'Manager, Bridge Engineer',
+		role: 'Manager, Project Manager',
 		firstname: 'Enkhbayar',
 		lastname: 'Sanduijav',
 		image: '/images/members/enkhbayar.jpg',
 		bio: null,
 		current: [
 			{
-				title: 'Manager, Bridge Engineer',
+				title: 'Manager, Project Manager',
 				organization: 'Mirai Technologies LLC',
 				date: 'Since 2026',
 				location: 'Ulaanbaatar, Mongolia'
