@@ -839,6 +839,68 @@ export const membersJP = [
 	},
 	{
 		role: 'コンサルタント',
+		firstname: 'Oulun',
+		lastname: 'Lkhagvasuren',
+		image: '/images/members/oulun.jpg',
+		bio: '大阪大学の博士後期課程に在籍。機械工学および生体工学を専門的背景とし、数理モデリングと人工知能を活用した複雑な課題の解決に関心を持つ。',
+		current: [
+			{
+				title: 'コンサルタント',
+				organization: 'Mirai Technologies LLC',
+				date: '2026年より',
+				location: 'モンゴル、ウランバートル'
+			},
+			{
+				title: '博士後期課程学生',
+				organization: '大阪大学',
+				date: '2026年より',
+				location: '日本、大阪'
+			}
+		],
+		experiences: [
+			{
+				title: '客員研究学生（機械学習）',
+				organization: 'マラヤ大学',
+				date: '2025年',
+				location: 'マレーシア、クアラルンプール'
+			}
+		],
+		educations: [
+			{
+				title: '博士後期課程（生体工学）',
+				organization: '大阪大学',
+				date: '2026年 - 現在',
+				location: '日本、大阪'
+			},
+			{
+				title: '修士（機械科学・生体工学）',
+				organization: '大阪大学',
+				date: '2024年 - 2026年',
+				location: '日本、大阪'
+			},
+			{
+				title: '学士（機械科学）',
+				organization: '大阪大学',
+				date: '2020年 - 2024年',
+				location: '日本、大阪'
+			}
+		],
+		projects: [
+			'VLAを活用したヒューマノイドロボティクス',
+			'機械学習を用いた生物学研究のための画像解析',
+			'数理モデリングによる老化の不可避性および不可逆性の理論的解明（https://doi.org/10.64898/2026.05.19.726278）'
+		],
+		achievements: [
+			'公益財団法人徳洲会国際奨学財団、奨学生採用（2回）、2024年 - 2026年',
+			'公益財団法人木下記念事業団、奨学生採用（2回）、2026年 - 2028年',
+			'Global Engineering-Scientist Frontier Award（大阪大学大学院基礎工学研究科）、2026年',
+			'第64回生物物理若手の会夏の学校、デザイン賞、2024年',
+			'第16回日本生物物理学会中国四国支部会大会、若手発表奨励賞、2025年',
+			'第1回MEI異分野学生交流会、優秀賞、2025年'
+		]
+	},
+	{
+		role: 'コンサルタント',
 		firstname: 'Erdenebileg',
 		lastname: 'Batbaatar',
 		image: '/images/members/erdenebileg.jpg',
@@ -3545,6 +3607,68 @@ export const membersEN = [
 		],
 		projects: [],
 		achievements: []
+	},
+	{
+		role: 'Consultant',
+		firstname: 'Oulun',
+		lastname: 'Lkhagvasuren',
+		image: '/images/members/oulun.jpg',
+		bio: 'Doctoral student at The University of Osaka with a background in mechanical engineering and bioengineering, interested in applying mathematical modeling and artificial intelligence to solve complex problems.',
+		current: [
+			{
+				title: 'Consultant',
+				organization: 'Mirai Technologies LLC',
+				date: 'Since 2026',
+				location: 'Ulaanbaatar, Mongolia'
+			},
+			{
+				title: 'Doctoral Student',
+				organization: 'The University of Osaka',
+				date: 'Since 2026',
+				location: 'Osaka, Japan'
+			}
+		],
+		experiences: [
+			{
+				title: 'Visiting Research Student (Machine Learning)',
+				organization: 'Universiti Malaya',
+				date: '2025',
+				location: 'Kuala Lumpur, Malaysia'
+			}
+		],
+		educations: [
+			{
+				title: 'Ph.D. in Bioengineering',
+				organization: 'The University of Osaka',
+				date: '2026 - Present',
+				location: 'Osaka, Japan'
+			},
+			{
+				title: 'M.S. in Mechanical Science and Bioengineering',
+				organization: 'The University of Osaka',
+				date: '2024 - 2026',
+				location: 'Osaka, Japan'
+			},
+			{
+				title: 'B.S. in Mechanical Science',
+				organization: 'The University of Osaka',
+				date: '2020 - 2024',
+				location: 'Osaka, Japan'
+			}
+		],
+		projects: [
+			'VLA-Based Humanoid Robotics',
+			'Machine Learning-Based Image Analysis for Biological Research',
+			'Theoretical Explanation of the Inevitability and Irreversibility of Aging Using Mathematical Modeling (https://doi.org/10.64898/2026.05.19.726278)'
+		],
+		achievements: [
+			'Tokushukai International Scholarship Foundation, Two-Time Scholarship Recipient, 2024 - 2026',
+			'Kinoshita Memorial Foundation, Two-Time Scholarship Recipient, 2026 - 2028',
+			'Global Engineering-Scientist Frontier Award (Graduate School of Engineering Science, The University of Osaka), 2026',
+			'Design Award, 64th Summer School for Young Biophysicists, 2024',
+			'Young Researcher Presentation Encouragement Award, 16th Annual Meeting of the Chugoku-Shikoku Branch of the Biophysical Society of Japan, 2025',
+			'Excellence Award, 1st MEI Interdisciplinary Student Exchange Meeting, 2025'
+		]
 	},
 	{
 		role: 'Consultant',
